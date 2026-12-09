@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-08T04:24:03.314582+00:00",
+  "generated_at": "2026-12-09T01:18:49.567592+00:00",
   "source": "Local GitHub Actions report-file checks",
   "research_checks": [
     {
@@ -8,7 +8,7 @@
       "team": "Research",
       "file": "scout-report.md",
       "age_hours": 0.0,
-      "source_links_found": 63,
+      "source_links_found": 62,
       "status": "generated",
       "severity": "info",
       "detail": "File present; source accuracy not verified"
@@ -18,7 +18,7 @@
       "team": "Research",
       "file": "radar-report.md",
       "age_hours": 0.0,
-      "source_links_found": 33,
+      "source_links_found": 31,
       "status": "generated",
       "severity": "info",
       "detail": "File present; source accuracy not verified"
