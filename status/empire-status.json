@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-15T12:01:36.069589+00:00",
+  "generated_at": "2026-12-16T07:23:22.613037+00:00",
   "source": "Local GitHub Actions report-file checks",
   "research_checks": [
     {
@@ -48,7 +48,7 @@
       "team": "Grants",
       "file": "grant-hunter-report.md",
       "age_hours": 0.0,
-      "source_links_found": 170,
+      "source_links_found": 169,
       "status": "generated",
       "severity": "info",
       "detail": "File present; source accuracy not verified"
