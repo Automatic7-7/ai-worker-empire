@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22T20:51:42.282916+00:00",
+  "generated_at": "2026-12-23T20:42:44.736317+00:00",
   "source": "Local GitHub Actions report-file checks",
   "research_checks": [
     {
@@ -8,7 +8,7 @@
       "team": "Research",
       "file": "scout-report.md",
       "age_hours": 0.0,
-      "source_links_found": 57,
+      "source_links_found": 60,
       "status": "generated",
       "severity": "info",
       "detail": "File present; source accuracy not verified"
@@ -18,7 +18,7 @@
       "team": "Research",
       "file": "radar-report.md",
       "age_hours": 0.0,
-      "source_links_found": 31,
+      "source_links_found": 33,
       "status": "generated",
       "severity": "info",
       "detail": "File present; source accuracy not verified"
@@ -48,7 +48,7 @@
       "team": "Grants",
       "file": "grant-hunter-report.md",
       "age_hours": 0.0,
-      "source_links_found": 173,
+      "source_links_found": 172,
       "status": "generated",
       "severity": "info",
       "detail": "File present; source accuracy not verified"
